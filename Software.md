@@ -12,7 +12,7 @@ The Greenhouse system consists of two applications:
 	
 	* GreenhouseController - receives information from sensors and takes required action. 
 	
-	* SimulationEnvironment -overrides greenhouse sensor values with simulated ones when enabled.
+	* SimulationEnvironment - overrides greenhouse sensor values with simulated ones when enabled.
 	
 	* GPIOServer - is connected to the ventilation and irrigation actuators.
 	
