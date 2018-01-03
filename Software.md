@@ -6,7 +6,7 @@ Here is the overview of the Greenhouse system and the GreenhouseLib.
 
 The Greenhouse system consists of two applications:
 
-* GreenhouseApp - contains functionalities for the application to run:
+* GreenhouseApp - contains following components:
 
 	* CDP - core components of CDP Framework. No need to modify them.
 	
@@ -24,7 +24,7 @@ The Greenhouse system consists of two applications:
 	
 	* ADS1115IOServer - is connected to the soil moisture sensor.
 	
-* Gui - contains:
+* Gui - contains following views:
 
 	* Main View
 	* Temperature View
