@@ -65,9 +65,7 @@ The databaseUrl must be the ip address of the computer, where GreenhouseApp is c
 
 The buttons (CDPBaseButton) below are connected to the CDPDatabaseGraphWidget using the Signals and Slot mechanism and are used to control the CDPDatabaseGraphWidget behavior.
 
-
 ![Temperature View](https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/Config_Database_Graph_Widget.png)
-
 
 ### Configuration View
 
@@ -83,9 +81,9 @@ All CDPBaseSliders here are connected to the GreenhouseController component usin
 
 The application is built so that the GreenhouseController listens to I2CIOServer for temperature values, ADS1115IOServer for soil moisture value and TimeProvider for time. The GreenhouseController, based on the logic inside the GreenhouseLib, modifies Ventilating and Irrigating signals that in turn, is listened by GPIOserver. 
 
-![https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/GreenhouseController_Routing.png)
+![GreenhouseController Routing](https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/GreenhouseController_Routing.png)
 
-![https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/GPIOServer_Routing.png)
+![GPIOServer Routing](https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/GPIOServer_Routing.png)
 
 ### Simulation Environment
 
