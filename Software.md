@@ -4,7 +4,7 @@ Here is the overview of the Greenhouse system and the GreenhouseLib.
 
 ## Overview
 
-The Greenhouse system consists of two main applications:
+The Greenhouse system consists of two applications:
 
 * GreenhouseApp - contains functionalities for the application to run:
 
