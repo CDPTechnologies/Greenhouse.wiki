@@ -75,7 +75,7 @@ Configuration view allows to set boundaries to the measured values in the greenh
 
 All CDPBaseSliders here are connected to the GreenhouseController component using CDPSignals.
 
-![Configuration View](/home/lauri/CDP-Tech/sources/Greenhouse_documentation/Config_View.png)
+![Configuration View](https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/Config_View.png)
 
 ## Greenhouse App
 
