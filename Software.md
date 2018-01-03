@@ -79,7 +79,7 @@ All CDPBaseSliders here are connected to the GreenhouseController component usin
 
 ### Greenhouse Controller
 
-The application is built so that the GreenhouseController listens to I2CIOServer for temperature values, ADS1115IOServer for soil moisture value and TimeProvider for time. The GreenhouseController modifies Ventilating and Irrigating signals, based on the logic inside the GreenhouseLib.  Those signals are in turn, listened by GPIOserver. 
+The application is built so that the GreenhouseController listens to I2CIOServer for temperature values, ADS1115IOServer for soil moisture value and TimeProvider for time. The GreenhouseController modifies Ventilating and Irrigating signals, based on the logic inside the GreenhouseLib.  Those signals are in turn, listened by GPIOServer. 
 
 ![GreenhouseController Routing](https://raw.githubusercontent.com/wiki/CDPTechnologies/Greenhouse/GreenhouseController_Routing.png)
 
