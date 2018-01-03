@@ -101,7 +101,7 @@ The Interlock operator has been added inside the CDPSignals that reside inside t
 
 ![Interlock Operator](/home/lauri/CDP-Tech/sources/Greenhouse_documentation/TimeProvider_TimeSwitch.png)
 
-* A. This is the value of the interlock operator. If comparator B is true, will have the RoutedValue * D, otherwise will have the parent's, that is the CDPSignal, value.
+* A. This is the value of the interlock operator. If comparator B is true, will have the RoutedValue D, otherwise will have the parent's, that is the CDPSignal, value.
 * B. Comparator operator.
 * C. Routing for D.
 * D. This will become the interloc operator value if the comparison B is true.
