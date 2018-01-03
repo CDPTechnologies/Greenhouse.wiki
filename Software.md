@@ -95,7 +95,7 @@ Simulation speed can be changed during run-time by changing SimSpeedMultiplier v
 
 ![Simulation Environment](/home/lauri/CDP-Tech/sources/Greenhouse_documentation/SimulationEnvironment_SimSpeed.png)
 
-###Interlock Operator
+### Interlock Operator
 
 The Interlock operator has been added inside the CDPSignals that reside inside the I2CIOServer, ADS1115IOServer and TimeProvider. The purpose of the Interlock operator here is to switch between real values coming from hardware and simuated values when SimulationEnvironment is enabled. That way, the Greenhouse system can work in dual mode. For example, the following images show how the interlock operator, that is inside the CurrTime signal inside the TimeProvider component, has been configured.
 
