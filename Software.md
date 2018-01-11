@@ -45,7 +45,7 @@ The GreenhouseLib is custom built library to control and simulate a simple worki
 
 The main view consists of two distinguishable parts - custom created Menu and CDPBaseStackedWidget. 
 
-CDPBaseStackedWidget allows to stack multiple widgets. The Buttons (CDPBaseMenuButton) in the Menu are connected to the CDPBaseStackedWidget using the Signals and Slot mechanism where each button sends a different index number to the CDPBaseStackWidget thus allowing CDPBaseStackedWidget to change views accordingly.
+CDPBaseStackedWidget allows to stack multiple widgets. The Buttons (CDPBaseMenuButton) in the Menu are connected to the CDPBaseStackedWidget using the Signals and Slot mechanism where each button sends a different index number to the CDPBaseStackedWidget thus allowing CDPBaseStackedWidget to change views accordingly.
 
 The CDPBaseMeters show different Greenhouse sensor values like inside and outside temperature and soil moisture level. Inside temperature and moisture meter also show a green sector during runtime that represents user configured allowed range for that specific parameter.
 
